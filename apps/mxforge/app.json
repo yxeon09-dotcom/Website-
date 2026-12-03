@@ -1,6 +1,7 @@
 {
   "name": "MxForge",
   "featured": true,
+  "icon": "https://yxeon09-dotcom.github.io/Website-/apps/mxforge/icon.png",
   "emoji": "🔧",
   "g": "linear-gradient(135deg,#5856d6,#007aff)",
   "cat": {"ku": "ئامراز", "en": "Tools"},
