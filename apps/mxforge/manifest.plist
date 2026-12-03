@@ -7,7 +7,7 @@
     <key>url</key><string>https://github.com/yxeon09-dotcom/Website-/releases/download/v1/MxForge_1.0_1796047956.ipa</string>
   </dict></array>
   <key>metadata</key><dict>
-    <key>bundle-identifier</key><string>com.yourname.myapp</string>
+    <key>bundle-identifier</key><string>com.mxforge.app</string>
     <key>bundle-version</key><string>1.0</string>
     <key>kind</key><string>software</string>
     <key>title</key><string>MxForge</string>
