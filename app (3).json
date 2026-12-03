@@ -1,0 +1,26 @@
+{
+  "name": "Quick Notes",
+  "featured": true,
+  "emoji": "📝",
+  "g": "linear-gradient(135deg,#34c759,#30b0c7)",
+  "cat": {
+    "ku": "بەرهەمهێنان",
+    "ar": "إنتاجية",
+    "en": "Productivity",
+    "tr": "Verimlilik"
+  },
+  "ver": "3.1.0",
+  "size": "22 MB",
+  "sub": {
+    "ku": "تێبینی خێرا",
+    "ar": "ملاحظات سريعة",
+    "en": "Capture ideas fast",
+    "tr": "Hızlı notlar"
+  },
+  "desc": {
+    "ku": "تێبینییەکانت بنووسە و ڕێکیان بخە.",
+    "ar": "اكتب ملاحظاتك ونظّمها.",
+    "en": "Write and organize your notes.",
+    "tr": "Notlarını yaz ve düzenle."
+  }
+}
