@@ -1,14 +1,14 @@
 {
   "name": "Esign",
   "featured": false,
-  "icon": "https://yxeon09-dotcom.github.io/Website-/apps/esign/esignicon.png",
+  "icon": "https://yxeon09-dotcom.github.io/Website-/apps/Esign/esignicon.png",
   "emoji": "✍️",
   "g": "linear-gradient(135deg,#5856d6,#007aff)",
   "cat": {"ku": "ئامراز", "en": "Tools"},
   "bundle": "p3.xyz.yyyue.esign",
   "ver": "1.0",
   "size": "8.7 MB",
-  "url": "https://raw.githubusercontent.com/yxeon09-dotcom/Website-/main/apps/esign/esign.ipa",
+  "url": "https://raw.githubusercontent.com/yxeon09-dotcom/Website-/main/apps/Esign/esign.ipa",
   "sub": {"ku": "بەرنامەیەک بۆ ساینکردنی فایلی IPA.", "en": "An app for signing IPA files."},
   "desc": {"ku": "بەرنامەیەک بۆ ساینکردنی فایلی IPA لەسەر ئایفۆن.", "en": "An app for signing IPA files on iPhone."}
 }
