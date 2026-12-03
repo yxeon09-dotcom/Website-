@@ -1,0 +1,11 @@
+{
+  "name": "MxForge",
+  "featured": true,
+  "emoji": "🔧",
+  "g": "linear-gradient(135deg,#5856d6,#007aff)",
+  "cat": {"ku": "ئامراز", "en": "Tools"},
+  "ver": "1.0",
+  "size": "7.23 MB",
+  "sub": {"ku": "بەرنامەیەک بۆ گۆڕینی ئۆفسێتی فایلەکان.", "en": "A tool for shifting file offsets."},
+  "desc": {"ku": "بەرنامەیەک بۆ گۆڕینی ئۆفسێتی فایلەکان.", "en": "A tool for shifting file offsets."}
+}
