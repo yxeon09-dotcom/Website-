@@ -1,14 +1,14 @@
 {
   "name": "Esign",
   "featured": false,
-  "icon": "https://YOUR-SITE.netlify.app/apps/Esign/esignicon.png",
+  "icon": "https://mamzagros.netlify.app/apps/Esign/esignicon.png",
   "emoji": "✍️",
   "g": "linear-gradient(135deg,#5856d6,#007aff)",
   "cat": {"ku": "ئامراز", "en": "Tools"},
   "bundle": "p3.xyz.yyyue.esign",
   "ver": "1.0",
   "size": "8.7 MB",
-  "url": "https://YOUR-SITE.netlify.app/apps/Esign/esign.ipa",
+  "url": "https://mamzagros.netlify.app/apps/Esign/esign.ipa",
   "sub": {"ku": "بەرنامەیەک بۆ ساینکردنی فایلی IPA.", "en": "An app for signing IPA files."},
   "desc": {"ku": "بەرنامەیەک بۆ ساینکردنی فایلی IPA لەسەر ئایفۆن.", "en": "An app for signing IPA files on iPhone."}
 }
