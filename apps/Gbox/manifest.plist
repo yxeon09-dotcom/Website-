@@ -29,7 +29,7 @@
 			<key>metadata</key>
 			<dict>
 				<key>bundle-identifier</key>
-				<string>com.gbox.app</string>
+				<string>com.ncs.gbox</string>
 				<key>bundle-version</key>
 				<string>5.6.8</string>
 				<key>kind</key>
