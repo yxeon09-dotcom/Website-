@@ -6,11 +6,13 @@ try { const s = localStorage.getItem("lang"); if (T[s]) L = s; } catch (e) {}
 try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
 
 const pick = o => (o && (o[L] || o.ku || o.en)) || "";
-const BASE = SITE.base || location.href.replace(/[?#].*$/, "").replace(/\/[^\/]*$/, "");
+const BASE = (SITE.base || location.href.replace(/[?#].*$/, "").replace(/\/[^\/]*$/, "")).replace(/\/+$/, "");
 // وێنە و فایلەکان نسبین بە فۆڵدەری ئەپەکە: apps/<id>/...
 const asset = (a, p) => /^(https?:|data:|\/)/.test(p) ? p : `apps/${a.id}/${p}`;
 const link = a => {
-  const m = (CERT && SITE.signApi) ? `${SITE.signApi}/manifest/${CERT.id}/${a.id}.plist` : `${BASE}/apps/${a.id}/manifest.plist`;
+  const m = (CERT && SITE.signApi)
+    ? `${String(SITE.signApi).replace(/\/+$/, "")}/manifest/${CERT.id}/${a.id}.plist`
+    : `${BASE}/apps/${a.id}/manifest.plist`;
   return "itms-services://?action=download-manifest&url=" + encodeURIComponent(m);
 };
 const icon = a => a.icon
@@ -132,7 +134,8 @@ function tab(n) {
 function openSheet(id) {
   const a = APPS.find(x => x.id === id), t = T[L];
   if (!a) return;
-  $("panel").innerHTML = `<div class="grab"></div><div class="head">${icon(a)}<div><h2>${esc(a.name)}</h2><p>${esc(pick(a.sub))}</p><u class="tag lg"style="--c:${(SECTIONS.find(x => x.id === secOf(a)) || {}).c}">${esc((SECTIONS.find(x => x.id === secOf(a)) || {}).name || "")}</u></div></div>
+  const sec = SECTIONS.find(x => x.id === secOf(a)) || {};
+  $("panel").innerHTML = `<div class="grab"></div><div class="head">${icon(a)}<div><h2>${esc(a.name)}</h2><p>${esc(pick(a.sub))}</p><u class="tag lg" style="--c:${esc(sec.c || "")}">${esc(sec.name || "")}</u></div></div>
   <div class="meta"><div><small>${t.ver}</small><b dir="ltr">${esc(a.ver || "-")}</b></div><div><small>${t.size}</small><b dir="ltr">${esc(a.size || "-")}</b></div><div><small>${t.cat}</small><b>${esc(pick(a.cat))}</b></div></div>
   ${a.shots && a.shots.length ? `<div class="shots">${a.shots.map(s => `<img src="${esc(asset(a, s))}" alt="" loading="lazy">`).join("")}</div>` : ""}
   <p class="desc">${esc(pick(a.desc))}</p><a class="big" href="${link(a)}">${t.get}</a><p class="note">${t.note}</p>`;
@@ -177,7 +180,7 @@ document.addEventListener("click", e => {
   if (e.target.closest("[data-act=rm-no]")) { closeSheet(); return; }
   if (e.target.closest("[data-act=rm-yes]")) {
     closeSheet();
-    if (SITE.signApi && CERT) fetch(SITE.signApi + "/certs/" + CERT.id, { method: "DELETE" }).catch(() => {});
+    if (SITE.signApi && CERT) fetch(String(SITE.signApi).replace(/\/+$/, "") + "/certs/" + CERT.id, { method: "DELETE" }).catch(() => {});
     CERT = null; NOTE = ""; F = { p12: null, prov: null };
     try { localStorage.removeItem(CK); } catch (_) {}
     renderCert(); render();
