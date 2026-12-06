@@ -1,1 +1,13 @@
-
+{
+  "name": "Esign",
+  "ver": "5",
+  "size": "8.7MB",
+  "section": "tools",
+  "order": 1,
+  "icon": "IMG_3688.JPG",
+  "g": "#0ea5e9",
+  "desc": {
+    "ku": "بەرنامەیەکە بەکاردێت بۆ داونڵۆد کردنی فایلی IPA",
+    "en": "For downloading IPA files"
+  }
+}
