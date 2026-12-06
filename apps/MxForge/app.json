@@ -1,10 +1,13 @@
 {
   "name": "MxForge",
-  "version": "1.1",
+  "ver": "1.1",
   "size": "7MB",
   "section": "tools",
   "order": 7,
-  "icon": "apps/MxForge/F6349998-B58F-4E90-9278-DDEB9E38248C.PNG",
+  "icon": "F6349998-B58F-4E90-9278-DDEB9E38248C.PNG",
   "g": "#0ea5e9",
-  "description": "بەرنامەیەک بۆ گۆڕینی ۆفسێت "
+  "desc": {
+    "ku": "بەرنامەیەک بۆ گۆڕینی ۆفسێت",
+    "en": "A tool for changing offsets"
+  }
 }
